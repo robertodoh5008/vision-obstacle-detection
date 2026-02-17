@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Auto-generated calibration data
+homography.json
+corridor_lines_img.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+run_log.csv
+
+# IDE
+.vscode/
+.claude/
